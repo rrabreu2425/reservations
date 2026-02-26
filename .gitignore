@@ -1,0 +1,19 @@
+# Python / Django
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+
+# Django static / media (opcional)
+staticfiles/
+media/
+
+# Node / React / Vite
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
